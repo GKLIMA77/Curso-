@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quicklist — Lista de Compras</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="header">
+    <h1>🛒 Quicklist</h1>
+    <p>Sua lista de compras da semana</p>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-label">
+      <span id="progressText">0 de 0 concluídos</span>
+      <span id="progressPct">0%</span>
+    </div>
+  </div>
+
+  <div class="add-row">
+    <input type="text" id="itemInput" placeholder="Ex: 2kg de arroz" maxlength="60">
+    <button id="addBtn" aria-label="Adicionar item">+</button>
+  </div>
+
+  <ul class="list" id="list"></ul>
+
+  <div class="footer-actions">
+    <button class="clear-done" id="clearDone">Limpar concluídos</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
